@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Қолжетімді интерактивті галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initializeGallery()"> <h1 id="title">Менің фотогалереям</h1>
+
+    <div id="image">
+        Суретті көру үшін үстіне апарыңыз немесе Tab пернесін басыңыз.
+    </div>
+
+<div class="thumbnails">
+    <img class="preview" alt="Таулар" src="https://picsum.photos/id/10/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    
+    <img class="preview" alt="Орман" src="https://picsum.photos/id/28/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" alt="Теңіз" src="https://picsum.photos/id/37/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" alt="Сарқырама" src="https://picsum.photos/id/42/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" alt="Қала" src="https://picsum.photos/id/57/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" alt="Көл" src="https://picsum.photos/id/103/400/300" 
+         onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
